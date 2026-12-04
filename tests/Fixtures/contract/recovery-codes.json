@@ -1,0 +1,232 @@
+{
+    "alphabet": "ABCDEFGHIJKLMNPQRSTUVWXYZ0123456789",
+    "normalize": [
+        {
+            "typed": "ABCDE-12345",
+            "normalized": "ABCDE-12345"
+        },
+        {
+            "typed": "abcde-12345",
+            "normalized": "ABCDE-12345"
+        },
+        {
+            "typed": "abcde12345",
+            "normalized": "ABCDE-12345"
+        },
+        {
+            "typed": "ABCDE 12345",
+            "normalized": "ABCDE-12345"
+        },
+        {
+            "typed": " abcde - 12345 ",
+            "normalized": "ABCDE-12345"
+        },
+        {
+            "typed": "AB CD E1 23 45",
+            "normalized": "ABCDE-12345"
+        },
+        {
+            "typed": "ABCDO-1O345",
+            "normalized": "ABCD0-10345"
+        },
+        {
+            "typed": "abcdefghij",
+            "normalized": "ABCDE-FGHIJ"
+        },
+        {
+            "typed": "ABCDE-1234",
+            "normalized": "ABCDE-1234"
+        },
+        {
+            "typed": "ABCDE-123456",
+            "normalized": "ABCDE-123456"
+        },
+        {
+            "typed": "ABCDE_12345",
+            "normalized": "ABCDE_12345"
+        },
+        {
+            "typed": "ÄBCDE-12345",
+            "normalized": "ÄBCDE-12345"
+        },
+        {
+            "typed": "imported-code-of-another-shape",
+            "normalized": "imported-code-of-another-shape"
+        },
+        {
+            "typed": "  padded imported  ",
+            "normalized": "padded imported"
+        },
+        {
+            "typed": "",
+            "normalized": ""
+        },
+        {
+            "typed": "abcde--12345",
+            "normalized": "ABCDE-12345"
+        }
+    ],
+    "stored": [
+        "ABCDE-12345",
+        "FGHJK-67890",
+        "abcde-0o0o0",
+        "imported-code-of-another-shape"
+    ],
+    "matches": [
+        {
+            "typed": "ABCDE-12345",
+            "matched": "ABCDE-12345",
+            "remaining": [
+                "FGHJK-67890",
+                "abcde-0o0o0",
+                "imported-code-of-another-shape"
+            ]
+        },
+        {
+            "typed": "abcde-12345",
+            "matched": "ABCDE-12345",
+            "remaining": [
+                "FGHJK-67890",
+                "abcde-0o0o0",
+                "imported-code-of-another-shape"
+            ]
+        },
+        {
+            "typed": "abcde12345",
+            "matched": "ABCDE-12345",
+            "remaining": [
+                "FGHJK-67890",
+                "abcde-0o0o0",
+                "imported-code-of-another-shape"
+            ]
+        },
+        {
+            "typed": "ABCDE 12345",
+            "matched": "ABCDE-12345",
+            "remaining": [
+                "FGHJK-67890",
+                "abcde-0o0o0",
+                "imported-code-of-another-shape"
+            ]
+        },
+        {
+            "typed": " abcde - 12345 ",
+            "matched": "ABCDE-12345",
+            "remaining": [
+                "FGHJK-67890",
+                "abcde-0o0o0",
+                "imported-code-of-another-shape"
+            ]
+        },
+        {
+            "typed": "AB CD E1 23 45",
+            "matched": "ABCDE-12345",
+            "remaining": [
+                "FGHJK-67890",
+                "abcde-0o0o0",
+                "imported-code-of-another-shape"
+            ]
+        },
+        {
+            "typed": "ABCDO-1O345",
+            "matched": null,
+            "remaining": null
+        },
+        {
+            "typed": "abcdefghij",
+            "matched": null,
+            "remaining": null
+        },
+        {
+            "typed": "ABCDE-1234",
+            "matched": null,
+            "remaining": null
+        },
+        {
+            "typed": "ABCDE-123456",
+            "matched": null,
+            "remaining": null
+        },
+        {
+            "typed": "ABCDE_12345",
+            "matched": null,
+            "remaining": null
+        },
+        {
+            "typed": "ÄBCDE-12345",
+            "matched": null,
+            "remaining": null
+        },
+        {
+            "typed": "imported-code-of-another-shape",
+            "matched": "imported-code-of-another-shape",
+            "remaining": [
+                "ABCDE-12345",
+                "FGHJK-67890",
+                "abcde-0o0o0"
+            ]
+        },
+        {
+            "typed": "  padded imported  ",
+            "matched": null,
+            "remaining": null
+        },
+        {
+            "typed": "",
+            "matched": null,
+            "remaining": null
+        },
+        {
+            "typed": "abcde--12345",
+            "matched": "ABCDE-12345",
+            "remaining": [
+                "FGHJK-67890",
+                "abcde-0o0o0",
+                "imported-code-of-another-shape"
+            ]
+        },
+        {
+            "typed": "fghjk67890",
+            "matched": "FGHJK-67890",
+            "remaining": [
+                "ABCDE-12345",
+                "abcde-0o0o0",
+                "imported-code-of-another-shape"
+            ]
+        },
+        {
+            "typed": "ABCDE-00000",
+            "matched": "abcde-0o0o0",
+            "remaining": [
+                "ABCDE-12345",
+                "FGHJK-67890",
+                "imported-code-of-another-shape"
+            ]
+        },
+        {
+            "typed": "IMPORTED-CODE-OF-ANOTHER-SHAPE",
+            "matched": null,
+            "remaining": null
+        }
+    ],
+    "json_column": {
+        "list": [
+            "ABCDE-12345",
+            "a/b\\c\"d",
+            "ünï €",
+            "tab\tnew\nline",
+            "😀"
+        ],
+        "stored": "[\"ABCDE-12345\",\"a\\/b\\\\c\\\"d\",\"\\u00fcn\\u00ef \\u20ac\",\"tab\\tnew\\nline\",\"\\ud83d\\ude00\"]"
+    },
+    "hashes": [
+        {
+            "code": "ABCDE-12345",
+            "hash": "$2y$10$/nEVSAKVw.Dj8tPXKJ2mnO2DW9bKPg6uQnEWJqGQa1KR4bJz2u8Uq"
+        },
+        {
+            "code": "FGHJK-67890",
+            "hash": "$2y$10$DhXhC.KzKmr4dkw1Th5hbOlYxW8SQJrIpqMBy8l74KUIOt4jpYhNC"
+        }
+    ]
+}

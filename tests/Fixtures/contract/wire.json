@@ -1,0 +1,126 @@
+{
+    "methods": [
+        "totp",
+        "recovery_code"
+    ],
+    "verification_results": [
+        {
+            "verified": true,
+            "method": "totp",
+            "remainingRecoveryCodes": 7,
+            "replayed": false
+        },
+        {
+            "verified": true,
+            "method": "recovery_code",
+            "remainingRecoveryCodes": 0,
+            "replayed": false
+        },
+        {
+            "verified": false,
+            "method": null,
+            "remainingRecoveryCodes": 3,
+            "replayed": false
+        },
+        {
+            "verified": false,
+            "method": null,
+            "remainingRecoveryCodes": 5,
+            "replayed": true
+        }
+    ],
+    "statuses": [
+        {
+            "enabled": true,
+            "pending": false,
+            "recoveryCodesRemaining": 8,
+            "confirmedAt": "2023-11-14T22:13:20.000000Z"
+        },
+        {
+            "enabled": false,
+            "pending": true,
+            "recoveryCodesRemaining": 8,
+            "confirmedAt": null
+        },
+        {
+            "enabled": false,
+            "pending": false,
+            "recoveryCodesRemaining": 0,
+            "confirmedAt": null
+        }
+    ],
+    "setup": {
+        "secret": "JBSWY3DPEHPK3PXP",
+        "provisioningUri": "otpauth://totp/Acme:jane%40acme.io?secret=JBSWY3DPEHPK3PXP&issuer=Acme&algorithm=SHA1&digits=6&period=30",
+        "recoveryCodes": [
+            "ABCDE-12345",
+            "FGHJK-67890"
+        ],
+        "issuer": "Acme"
+    },
+    "messages": [
+        {
+            "error": "InvalidTwoFactorCodeException",
+            "message": "The provided two-factor code is invalid."
+        },
+        {
+            "error": "TwoFactorAlreadyEnabledException",
+            "message": "Two-factor authentication is already enabled."
+        },
+        {
+            "error": "TwoFactorNotPendingException",
+            "message": "There is no pending two-factor enrolment to confirm."
+        },
+        {
+            "error": "TwoFactorNotPendingException",
+            "message": "Two-factor authentication is already enabled; there is no pending enrolment to confirm."
+        },
+        {
+            "error": "TwoFactorRateLimitedException",
+            "message": "Too many two-factor attempts; retry in 42 second(s)."
+        },
+        {
+            "error": "TwoFactorRateLimitedException",
+            "message": "Too many two-factor attempts; retry in 1 second(s)."
+        },
+        {
+            "error": "InvalidTwoFactorConfigException",
+            "message": "Invalid two-factor \"window\" (3); expected an integer between 0 and 2 timesteps."
+        },
+        {
+            "error": "InvalidTwoFactorConfigException",
+            "message": "Invalid two-factor \"secret_length\" (15); expected at least 16 base32 characters (80+ bits)."
+        },
+        {
+            "error": "InvalidTwoFactorConfigException",
+            "message": "Invalid two-factor \"secret_length\" (4097); expected at most 4096 base32 characters."
+        },
+        {
+            "error": "InvalidTwoFactorConfigException",
+            "message": "Invalid two-factor \"cache.ttl\" (60); expected at least 90 seconds, (2 × window + 1) × period, so a claimed code cannot outlive its replay record."
+        }
+    ],
+    "fake": {
+        "secret": "FAKESECRET234567",
+        "secret_20": "FAKESECRET234567FAKE",
+        "secret_40": "FAKESECRET234567FAKESECRET234567FAKESECR",
+        "recovery_codes": [
+            "FAKE-0001-0001",
+            "FAKE-0002-0002",
+            "FAKE-0003-0003"
+        ],
+        "recovery_codes_default": [
+            "FAKE-0001-0001",
+            "FAKE-0002-0002",
+            "FAKE-0003-0003",
+            "FAKE-0004-0004",
+            "FAKE-0005-0005",
+            "FAKE-0006-0006",
+            "FAKE-0007-0007",
+            "FAKE-0008-0008"
+        ],
+        "current_code": "123456",
+        "uri": "otpauth://totp/Fake:jane%40acme.io?secret=FAKESECRET234567&issuer=Fake",
+        "uri_with_issuer": "otpauth://totp/Acme%20Corp:jane%2B1%40acme.io?secret=FAKESECRET234567&issuer=Acme%20Corp"
+    }
+}

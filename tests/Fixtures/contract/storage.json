@@ -1,0 +1,21 @@
+{
+    "app_key": "base64:2fl+Ktvkfl+Fuz4Qp/A75G2RTiWVA/ZoKZvp6fiiM10=",
+    "secret": "JBSWY3DPEHPK3PXPJBSWY3DPEHPK3PXP",
+    "recovery_codes": [
+        "ABCDE-12345",
+        "FGHJK-67890",
+        "KLMNP-24680"
+    ],
+    "rows": [
+        {
+            "storage": "encrypted",
+            "two_factor_secret": "eyJpdiI6IkJkNWhRUUJYZnJESm1KaEVmU0Q1dEE9PSIsInZhbHVlIjoiNGEwaTRvT3EzL2lpNEI2NmhVZVh1T2VuVnY2RTVDOGs2eXNOVVFBR2Q2bkRCbFV2VGd6UXk2cW5VSUYvMWFXSyIsIm1hYyI6IjIyZjk3ZWFjY2NmNjY1MTE3YjE5ZmFkNGNhYjZmMmNhNTBlODIwY2EyYzI2NmNjOGE0ZWYxMzZjNjAzNTczYzkiLCJ0YWciOiIifQ==",
+            "two_factor_recovery_codes": "eyJpdiI6IkhvaEV1aXlNSFBuYld2ZTYvUjFRTXc9PSIsInZhbHVlIjoiaVpGNDBhS0VlUjU5NzZuTzRzbWF4NWswZjFTeUxRQzlsZjQ0dmRPbjBuc0h4YnAzb0JoMEI0WGU4UXlLUjY1eiIsIm1hYyI6ImQ3NzU5MDUxODI5OWMwZjI5MGJhY2ZhZTliZTkyZjYxZTMyMGY3ZTU0ZTM4MWZkNDFjYTM1OWI0YTRkY2NlN2IiLCJ0YWciOiIifQ=="
+        },
+        {
+            "storage": "hashed",
+            "two_factor_secret": "eyJpdiI6InpZTjhFMGpmR3J2RGRmeGM1WXI2TlE9PSIsInZhbHVlIjoiK05oc3B1L3F2L3I0L1ZNVHhMa2x1TjMyVmhJeUJHRUpzUWpmRS9EY0JEOXNlblBhdnRSZnZMTDVYTS9NVXhETyIsIm1hYyI6ImUxNTVkOWRjYmFkOTA1NDNkY2ExNDQwNzIyZDIyNzY4ZDRhOTMyNWFkZmQ0MGM4YjU0ZjFjYWYyYWNjZGI3MTgiLCJ0YWciOiIifQ==",
+            "two_factor_recovery_codes": "[\"$2y$10$ouh7Q3MJLHCBOrnrgxblPOoAW9XIiV3zTLRsIhvQgs\\/3.6N5Lrbby\",\"$2y$10$VJNTqQO6KBTqV1EdSZse0uwAnWjL5cPelfiQPqstVGajrkB\\/Ujh8K\",\"$2y$10$X.xfloRpJFh2PMc9uUJGMuEaxxgWWvx8Vp5CMgd0GWMp.npBgmH4G\"]"
+        }
+    ]
+}

@@ -1,0 +1,1080 @@
+{
+    "codes": [
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 59,
+            "code": "287082"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1111111109,
+            "code": "081804"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1234567890,
+            "code": "005924"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1700000000,
+            "code": "921300"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 2000000000,
+            "code": "279037"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 59,
+            "code": "94287082"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1111111109,
+            "code": "07081804"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1234567890,
+            "code": "89005924"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1700000000,
+            "code": "81921300"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 2000000000,
+            "code": "69279037"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 59,
+            "code": "755224"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1111111109,
+            "code": "360094"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1234567890,
+            "code": "713351"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1700000000,
+            "code": "895298"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 2000000000,
+            "code": "864010"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 59,
+            "code": "26969429"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1111111109,
+            "code": "53199842"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1234567890,
+            "code": "45646852"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 1700000000,
+            "code": "27500754"
+        },
+        {
+            "algorithm": "sha1",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+            "at": 2000000000,
+            "code": "48111332"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 59,
+            "code": "119246"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1111111109,
+            "code": "084774"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1234567890,
+            "code": "819424"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1700000000,
+            "code": "769631"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 2000000000,
+            "code": "698825"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 59,
+            "code": "46119246"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1111111109,
+            "code": "68084774"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1234567890,
+            "code": "91819424"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1700000000,
+            "code": "47769631"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 2000000000,
+            "code": "90698825"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 59,
+            "code": "920136"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1111111109,
+            "code": "857319"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1234567890,
+            "code": "450756"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1700000000,
+            "code": "076628"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 2000000000,
+            "code": "471171"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 59,
+            "code": "02975832"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1111111109,
+            "code": "73878183"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1234567890,
+            "code": "32822685"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 1700000000,
+            "code": "56458984"
+        },
+        {
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZA",
+            "at": 2000000000,
+            "code": "80973627"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 59,
+            "code": "693936"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1111111109,
+            "code": "091201"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1234567890,
+            "code": "441116"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1700000000,
+            "code": "826435"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 2000000000,
+            "code": "618901"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 59,
+            "code": "90693936"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1111111109,
+            "code": "25091201"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1234567890,
+            "code": "93441116"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1700000000,
+            "code": "24826435"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 30,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 2000000000,
+            "code": "38618901"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 59,
+            "code": "550594"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1111111109,
+            "code": "023009"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1234567890,
+            "code": "275929"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1700000000,
+            "code": "800581"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 6,
+            "period": 60,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 2000000000,
+            "code": "791279"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 59,
+            "code": "02628588"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1111111109,
+            "code": "66411029"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1234567890,
+            "code": "45563764"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 1700000000,
+            "code": "02754079"
+        },
+        {
+            "algorithm": "sha512",
+            "digits": 8,
+            "period": 15,
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "at": 2000000000,
+            "code": "18601595"
+        }
+    ],
+    "verify": [
+        {
+            "now": 1700000000,
+            "offset": -90,
+            "code": "254961",
+            "window": null,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": -90,
+            "code": "254961",
+            "window": 0,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": -90,
+            "code": "254961",
+            "window": 1,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": -90,
+            "code": "254961",
+            "window": 2,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": -60,
+            "code": "713364",
+            "window": null,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": -60,
+            "code": "713364",
+            "window": 0,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": -60,
+            "code": "713364",
+            "window": 1,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": -60,
+            "code": "713364",
+            "window": 2,
+            "timestep": 56666664
+        },
+        {
+            "now": 1700000000,
+            "offset": -30,
+            "code": "276857",
+            "window": null,
+            "timestep": 56666665
+        },
+        {
+            "now": 1700000000,
+            "offset": -30,
+            "code": "276857",
+            "window": 0,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": -30,
+            "code": "276857",
+            "window": 1,
+            "timestep": 56666665
+        },
+        {
+            "now": 1700000000,
+            "offset": -30,
+            "code": "276857",
+            "window": 2,
+            "timestep": 56666665
+        },
+        {
+            "now": 1700000000,
+            "offset": 0,
+            "code": "921300",
+            "window": null,
+            "timestep": 56666666
+        },
+        {
+            "now": 1700000000,
+            "offset": 0,
+            "code": "921300",
+            "window": 0,
+            "timestep": 56666666
+        },
+        {
+            "now": 1700000000,
+            "offset": 0,
+            "code": "921300",
+            "window": 1,
+            "timestep": 56666666
+        },
+        {
+            "now": 1700000000,
+            "offset": 0,
+            "code": "921300",
+            "window": 2,
+            "timestep": 56666666
+        },
+        {
+            "now": 1700000000,
+            "offset": 30,
+            "code": "732303",
+            "window": null,
+            "timestep": 56666667
+        },
+        {
+            "now": 1700000000,
+            "offset": 30,
+            "code": "732303",
+            "window": 0,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": 30,
+            "code": "732303",
+            "window": 1,
+            "timestep": 56666667
+        },
+        {
+            "now": 1700000000,
+            "offset": 30,
+            "code": "732303",
+            "window": 2,
+            "timestep": 56666667
+        },
+        {
+            "now": 1700000000,
+            "offset": 60,
+            "code": "136087",
+            "window": null,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": 60,
+            "code": "136087",
+            "window": 0,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": 60,
+            "code": "136087",
+            "window": 1,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": 60,
+            "code": "136087",
+            "window": 2,
+            "timestep": 56666668
+        },
+        {
+            "now": 1700000000,
+            "offset": 90,
+            "code": "253938",
+            "window": null,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": 90,
+            "code": "253938",
+            "window": 0,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": 90,
+            "code": "253938",
+            "window": 1,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": 90,
+            "code": "253938",
+            "window": 2,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": null,
+            "code": "",
+            "window": null,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": null,
+            "code": "12345",
+            "window": null,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": null,
+            "code": "1234567",
+            "window": null,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": null,
+            "code": "12345a",
+            "window": null,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": null,
+            "code": " 123456",
+            "window": null,
+            "timestep": null
+        },
+        {
+            "now": 1700000000,
+            "offset": null,
+            "code": "000000",
+            "window": null,
+            "timestep": null
+        }
+    ],
+    "normalize": [
+        {
+            "digits": 6,
+            "typed": "123456",
+            "normalized": "123456"
+        },
+        {
+            "digits": 6,
+            "typed": "123 456",
+            "normalized": "123456"
+        },
+        {
+            "digits": 6,
+            "typed": "123-456",
+            "normalized": "123456"
+        },
+        {
+            "digits": 6,
+            "typed": " 123456 ",
+            "normalized": "123456"
+        },
+        {
+            "digits": 6,
+            "typed": "12 34 56",
+            "normalized": "123456"
+        },
+        {
+            "digits": 6,
+            "typed": "123--456",
+            "normalized": "123456"
+        },
+        {
+            "digits": 6,
+            "typed": "1234 5678",
+            "normalized": "1234 5678"
+        },
+        {
+            "digits": 6,
+            "typed": "1234-5678",
+            "normalized": "1234-5678"
+        },
+        {
+            "digits": 6,
+            "typed": "12345678",
+            "normalized": "12345678"
+        },
+        {
+            "digits": 6,
+            "typed": "123456789",
+            "normalized": "123456789"
+        },
+        {
+            "digits": 6,
+            "typed": "12345a",
+            "normalized": "12345a"
+        },
+        {
+            "digits": 6,
+            "typed": "１２３４５６",
+            "normalized": "１２３４５６"
+        },
+        {
+            "digits": 6,
+            "typed": "ABCDE-12345",
+            "normalized": "ABCDE-12345"
+        },
+        {
+            "digits": 6,
+            "typed": "",
+            "normalized": ""
+        },
+        {
+            "digits": 8,
+            "typed": "123456",
+            "normalized": "123456"
+        },
+        {
+            "digits": 8,
+            "typed": "123 456",
+            "normalized": "123 456"
+        },
+        {
+            "digits": 8,
+            "typed": "123-456",
+            "normalized": "123-456"
+        },
+        {
+            "digits": 8,
+            "typed": " 123456 ",
+            "normalized": " 123456 "
+        },
+        {
+            "digits": 8,
+            "typed": "12 34 56",
+            "normalized": "12 34 56"
+        },
+        {
+            "digits": 8,
+            "typed": "123--456",
+            "normalized": "123--456"
+        },
+        {
+            "digits": 8,
+            "typed": "1234 5678",
+            "normalized": "12345678"
+        },
+        {
+            "digits": 8,
+            "typed": "1234-5678",
+            "normalized": "12345678"
+        },
+        {
+            "digits": 8,
+            "typed": "12345678",
+            "normalized": "12345678"
+        },
+        {
+            "digits": 8,
+            "typed": "123456789",
+            "normalized": "123456789"
+        },
+        {
+            "digits": 8,
+            "typed": "12345a",
+            "normalized": "12345a"
+        },
+        {
+            "digits": 8,
+            "typed": "１２３４５６",
+            "normalized": "１２３４５６"
+        },
+        {
+            "digits": 8,
+            "typed": "ABCDE-12345",
+            "normalized": "ABCDE-12345"
+        },
+        {
+            "digits": 8,
+            "typed": "",
+            "normalized": ""
+        }
+    ],
+    "provisioning_uris": [
+        {
+            "secret": "JBSWY3DPEHPK3PXP",
+            "label": "user+tag@acme.io",
+            "issuer": null,
+            "config_issuer": "Acme Corp",
+            "app_name": "App",
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 30,
+            "uri": "otpauth://totp/Acme%20Corp:user%2Btag%40acme.io?secret=JBSWY3DPEHPK3PXP&issuer=Acme%20Corp&algorithm=SHA1&digits=6&period=30"
+        },
+        {
+            "secret": "JBSWY3DPEHPK3PXP",
+            "label": "user@acme.io",
+            "issuer": null,
+            "config_issuer": null,
+            "app_name": "Fallback App",
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 30,
+            "uri": "otpauth://totp/Fallback%20App:user%40acme.io?secret=JBSWY3DPEHPK3PXP&issuer=Fallback%20App&algorithm=SHA1&digits=6&period=30"
+        },
+        {
+            "secret": "JBSWY3DPEHPK3PXP",
+            "label": "jane@acme.io",
+            "issuer": "",
+            "config_issuer": "",
+            "app_name": "Fallback App",
+            "algorithm": "sha1",
+            "digits": 6,
+            "period": 30,
+            "uri": "otpauth://totp/Fallback%20App:jane%40acme.io?secret=JBSWY3DPEHPK3PXP&issuer=Fallback%20App&algorithm=SHA1&digits=6&period=30"
+        },
+        {
+            "secret": "JBSWY3DPEHPK3PXP",
+            "label": "jane@acme.io",
+            "issuer": "Tenant: Ünïcode/Ω",
+            "config_issuer": "Acme",
+            "app_name": "App",
+            "algorithm": "sha256",
+            "digits": 8,
+            "period": 60,
+            "uri": "otpauth://totp/Tenant%3A%20%C3%9Cn%C3%AFcode%2F%CE%A9:jane%40acme.io?secret=JBSWY3DPEHPK3PXP&issuer=Tenant%3A%20%C3%9Cn%C3%AFcode%2F%CE%A9&algorithm=SHA256&digits=8&period=60"
+        },
+        {
+            "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA",
+            "label": "a b:c?d&e=f",
+            "issuer": "  ",
+            "config_issuer": "Acme ~ Co.",
+            "app_name": "App",
+            "algorithm": "sha512",
+            "digits": 7,
+            "period": 15,
+            "uri": "otpauth://totp/Acme%20~%20Co.:a%20b%3Ac%3Fd%26e%3Df?secret=GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQGEZDGNA&issuer=Acme%20~%20Co.&algorithm=SHA512&digits=7&period=15"
+        }
+    ],
+    "secret_lengths": [
+        {
+            "requested": 16,
+            "length": 16,
+            "decodes": 10
+        },
+        {
+            "requested": 17,
+            "length": 18,
+            "decodes": 11
+        },
+        {
+            "requested": 19,
+            "length": 20,
+            "decodes": 12
+        },
+        {
+            "requested": 22,
+            "length": 23,
+            "decodes": 14
+        },
+        {
+            "requested": 24,
+            "length": 24,
+            "decodes": 15
+        },
+        {
+            "requested": 32,
+            "length": 32,
+            "decodes": 20
+        },
+        {
+            "requested": 4096,
+            "length": 4096,
+            "decodes": 2560
+        }
+    ],
+    "errors": [
+        {
+            "call": "generate_secret",
+            "argument": 15,
+            "outcome": {
+                "error": "InvalidTwoFactorConfigException",
+                "message": "Invalid two-factor \"secret_length\" (15); expected at least 16 base32 characters (80+ bits)."
+            }
+        },
+        {
+            "call": "generate_secret",
+            "argument": 4097,
+            "outcome": {
+                "error": "InvalidTwoFactorConfigException",
+                "message": "Invalid two-factor \"secret_length\" (4097); expected at most 4096 base32 characters."
+            }
+        },
+        {
+            "call": "verify_window",
+            "argument": 3,
+            "outcome": {
+                "error": "InvalidTwoFactorConfigException",
+                "message": "Invalid two-factor \"window\" (3); expected an integer between 0 and 2 timesteps."
+            }
+        },
+        {
+            "call": "current_code",
+            "argument": "not base32!",
+            "outcome": {
+                "error": "InvalidBase32Exception",
+                "message": "The two-factor secret is not valid base32. The value contains a character outside the base32 alphabet: [ ]."
+            }
+        },
+        {
+            "call": "provisioning_uri",
+            "argument": "not base32!",
+            "outcome": {
+                "error": "InvalidBase32Exception",
+                "message": "The two-factor secret is not valid base32. The value contains a character outside the base32 alphabet: [ ]."
+            }
+        },
+        {
+            "call": "current_code",
+            "argument": "JBSWY3DP=",
+            "outcome": {
+                "error": "InvalidBase32Exception",
+                "message": "The two-factor secret is not valid base32. The value contains a character outside the base32 alphabet: [=]."
+            }
+        },
+        {
+            "call": "provisioning_uri",
+            "argument": "JBSWY3DP=",
+            "outcome": {
+                "error": "InvalidBase32Exception",
+                "message": "The two-factor secret is not valid base32. The value contains a character outside the base32 alphabet: [=]."
+            }
+        },
+        {
+            "call": "current_code",
+            "argument": "jbswy3dpehpk3pxp",
+            "outcome": "324550"
+        },
+        {
+            "call": "provisioning_uri",
+            "argument": "jbswy3dpehpk3pxp",
+            "outcome": "otpauth://totp/Acme:jane%40acme.io?secret=JBSWY3DPEHPK3PXP&issuer=Acme&algorithm=SHA1&digits=6&period=30"
+        },
+        {
+            "call": "current_code",
+            "argument": "JBSWY3DPEHPK3PXQ",
+            "outcome": "822412"
+        },
+        {
+            "call": "provisioning_uri",
+            "argument": "JBSWY3DPEHPK3PXQ",
+            "outcome": "otpauth://totp/Acme:jane%40acme.io?secret=JBSWY3DPEHPK3PXQ&issuer=Acme&algorithm=SHA1&digits=6&period=30"
+        },
+        {
+            "call": "current_code",
+            "argument": "",
+            "outcome": {
+                "error": "InvalidTwoFactorSecretException",
+                "message": "The two-factor secret is not a usable key. OTP secret must not be empty."
+            }
+        },
+        {
+            "call": "provisioning_uri",
+            "argument": "",
+            "outcome": {
+                "error": "InvalidTwoFactorSecretException",
+                "message": "The two-factor secret is not a usable key. OTP secret must not be empty."
+            }
+        },
+        {
+            "call": "current_code",
+            "argument": "JBSWY3DP",
+            "outcome": {
+                "error": "InvalidTwoFactorSecretException",
+                "message": "The two-factor secret is not a usable key. OTP secret must decode to at least 10 bytes (80 bits)."
+            }
+        },
+        {
+            "call": "provisioning_uri",
+            "argument": "JBSWY3DP",
+            "outcome": "otpauth://totp/Acme:jane%40acme.io?secret=JBSWY3DP&issuer=Acme&algorithm=SHA1&digits=6&period=30"
+        },
+        {
+            "call": "current_code",
+            "argument": "AAAAAAAAAAAAAAAA",
+            "outcome": {
+                "error": "InvalidTwoFactorSecretException",
+                "message": "The two-factor secret is not a usable key. OTP secret must not be all zero bytes."
+            }
+        },
+        {
+            "call": "provisioning_uri",
+            "argument": "AAAAAAAAAAAAAAAA",
+            "outcome": "otpauth://totp/Acme:jane%40acme.io?secret=AAAAAAAAAAAAAAAA&issuer=Acme&algorithm=SHA1&digits=6&period=30"
+        }
+    ]
+}

@@ -1,0 +1,442 @@
+{
+    "secret": "JBSWY3DPEHPK3PXPJBSWY3DPEHPK3PXP",
+    "start": 1700000000,
+    "attempts": {
+        "max": 3,
+        "decay": 60
+    },
+    "steps": [
+        {
+            "action": "confirm",
+            "elapsed": 0,
+            "code": "000000",
+            "outcome": {
+                "error": "InvalidTwoFactorCodeException",
+                "message": "The provided two-factor code is invalid."
+            },
+            "events": [],
+            "status": {
+                "enabled": false,
+                "pending": true,
+                "recoveryCodesRemaining": 3,
+                "confirmedAt": null
+            }
+        },
+        {
+            "action": "confirm",
+            "elapsed": 0,
+            "code": "406058",
+            "outcome": null,
+            "events": [
+                {
+                    "event": "TwoFactorConfirmed"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 3,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "confirm",
+            "elapsed": 0,
+            "code": "406058",
+            "outcome": {
+                "error": "TwoFactorNotPendingException",
+                "message": "Two-factor authentication is already enabled; there is no pending enrolment to confirm."
+            },
+            "events": [],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 3,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 0,
+            "code": "406058",
+            "outcome": {
+                "verified": false,
+                "method": null,
+                "remainingRecoveryCodes": 3,
+                "replayed": true
+            },
+            "events": [
+                {
+                    "event": "TwoFactorReplayDetected",
+                    "timestep": 56666666
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 3,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 30,
+            "code": "661763",
+            "outcome": {
+                "verified": true,
+                "method": "totp",
+                "remainingRecoveryCodes": 3,
+                "replayed": false
+            },
+            "events": [
+                {
+                    "event": "TwoFactorVerified",
+                    "method": "totp"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 3,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 30,
+            "code": "406058",
+            "outcome": {
+                "verified": false,
+                "method": null,
+                "remainingRecoveryCodes": 3,
+                "replayed": true
+            },
+            "events": [
+                {
+                    "event": "TwoFactorReplayDetected",
+                    "timestep": 56666666
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 3,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 30,
+            "code": "996 875",
+            "outcome": {
+                "verified": true,
+                "method": "totp",
+                "remainingRecoveryCodes": 3,
+                "replayed": false
+            },
+            "events": [
+                {
+                    "event": "TwoFactorVerified",
+                    "method": "totp"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 3,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 30,
+            "code": "000000",
+            "outcome": {
+                "verified": false,
+                "method": null,
+                "remainingRecoveryCodes": 3,
+                "replayed": false
+            },
+            "events": [
+                {
+                    "event": "TwoFactorVerificationFailed"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 3,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 30,
+            "code": "aaaaa11111",
+            "outcome": {
+                "verified": true,
+                "method": "recovery_code",
+                "remainingRecoveryCodes": 2,
+                "replayed": false
+            },
+            "events": [
+                {
+                    "event": "RecoveryCodeConsumed",
+                    "remaining": 2
+                },
+                {
+                    "event": "TwoFactorVerified",
+                    "method": "recovery_code"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 2,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 40,
+            "code": "AAAAA-11111",
+            "outcome": {
+                "verified": false,
+                "method": null,
+                "remainingRecoveryCodes": 2,
+                "replayed": false
+            },
+            "events": [
+                {
+                    "event": "TwoFactorVerificationFailed"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 2,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 45,
+            "code": "111111",
+            "outcome": {
+                "verified": false,
+                "method": null,
+                "remainingRecoveryCodes": 2,
+                "replayed": false
+            },
+            "events": [
+                {
+                    "event": "TwoFactorVerificationFailed"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 2,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 50,
+            "code": "222222",
+            "outcome": {
+                "verified": false,
+                "method": null,
+                "remainingRecoveryCodes": 2,
+                "replayed": false
+            },
+            "events": [
+                {
+                    "event": "TwoFactorVerificationFailed"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 2,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 60,
+            "code": "333333",
+            "outcome": {
+                "error": "TwoFactorRateLimitedException",
+                "message": "Too many two-factor attempts; retry in 40 second(s)."
+            },
+            "events": [
+                {
+                    "event": "TwoFactorRateLimited",
+                    "secondsUntilAvailable": 40
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 2,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 60,
+            "code": "996875",
+            "outcome": {
+                "error": "TwoFactorRateLimitedException",
+                "message": "Too many two-factor attempts; retry in 40 second(s)."
+            },
+            "events": [
+                {
+                    "event": "TwoFactorRateLimited",
+                    "secondsUntilAvailable": 40
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 2,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 105,
+            "code": "962926",
+            "outcome": {
+                "verified": true,
+                "method": "totp",
+                "remainingRecoveryCodes": 2,
+                "replayed": false
+            },
+            "events": [
+                {
+                    "event": "TwoFactorVerified",
+                    "method": "totp"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 2,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 105,
+            "code": "BBBBB-22222",
+            "outcome": {
+                "verified": true,
+                "method": "recovery_code",
+                "remainingRecoveryCodes": 1,
+                "replayed": false
+            },
+            "events": [
+                {
+                    "event": "RecoveryCodeConsumed",
+                    "remaining": 1
+                },
+                {
+                    "event": "TwoFactorVerified",
+                    "method": "recovery_code"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 1,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "regenerate",
+            "elapsed": 105,
+            "code": null,
+            "outcome": 8,
+            "events": [
+                {
+                    "event": "RecoveryCodesRegenerated"
+                }
+            ],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 8,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "start",
+            "elapsed": 105,
+            "code": null,
+            "outcome": {
+                "error": "TwoFactorAlreadyEnabledException",
+                "message": "Two-factor authentication is already enabled."
+            },
+            "events": [],
+            "status": {
+                "enabled": true,
+                "pending": false,
+                "recoveryCodesRemaining": 8,
+                "confirmedAt": "2023-11-14T22:13:20.000000Z"
+            }
+        },
+        {
+            "action": "disable",
+            "elapsed": 105,
+            "code": null,
+            "outcome": null,
+            "events": [
+                {
+                    "event": "TwoFactorDisabled"
+                }
+            ],
+            "status": {
+                "enabled": false,
+                "pending": false,
+                "recoveryCodesRemaining": 0,
+                "confirmedAt": null
+            }
+        },
+        {
+            "action": "attempt",
+            "elapsed": 105,
+            "code": "CCCCC-33333",
+            "outcome": {
+                "verified": false,
+                "method": null,
+                "remainingRecoveryCodes": 0,
+                "replayed": false
+            },
+            "events": [],
+            "status": {
+                "enabled": false,
+                "pending": false,
+                "recoveryCodesRemaining": 0,
+                "confirmedAt": null
+            }
+        },
+        {
+            "action": "confirm",
+            "elapsed": 105,
+            "code": "123456",
+            "outcome": {
+                "error": "TwoFactorNotPendingException",
+                "message": "There is no pending two-factor enrolment to confirm."
+            },
+            "events": [],
+            "status": {
+                "enabled": false,
+                "pending": false,
+                "recoveryCodesRemaining": 0,
+                "confirmedAt": null
+            }
+        }
+    ]
+}

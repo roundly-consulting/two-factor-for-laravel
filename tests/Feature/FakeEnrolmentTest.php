@@ -147,3 +147,18 @@ it('fails an assertNothing once the write was recorded', function (string $verb,
     'regenerate' => ['regenerate', 'assertNothingRegenerated'],
     'disable' => ['disable', 'assertNothingDisabled'],
 ])->throws(TwoFactorAssertionFailedException::class, 'were recorded');
+
+it('sizes default secrets and code sets like the real service', function (): void {
+    config(['two-factor.secret_length' => 40, 'two-factor.recovery_codes.count' => 5]);
+    $fake = TwoFactor::fake();
+
+    expect($fake->generateSecret())->toHaveLength(40)
+        ->and($fake->generateSecret(20))->toHaveLength(20)
+        ->and($fake->generateRecoveryCodes())->toHaveCount(5)
+        ->and($fake->generateRecoveryCodes(2))->toHaveCount(2);
+
+    config(['two-factor.secret_length' => null, 'two-factor.recovery_codes.count' => null]);
+
+    expect($fake->generateSecret())->toHaveLength(32)
+        ->and($fake->generateRecoveryCodes())->toHaveCount(8);
+});

@@ -187,7 +187,8 @@ final class TwoFactorFake implements TwoFactorService
             return $this->secret;
         }
 
-        $length ??= 16;
+        // Unset: the configured length, as the real service does.
+        $length ??= ConfigGuard::secretLength();
 
         if ($length <= 0) {
             return '';
@@ -239,7 +240,7 @@ final class TwoFactorFake implements TwoFactorService
         // range(1, 0) counts *down* — it yields [1, 0], so a zero or negative
         // count has to short-circuit or the fake hands back codes nobody asked
         // for (the real service returns an empty list).
-        $count = max(0, $count ?? 8);
+        $count = max(0, $count ?? ConfigGuard::recoveryCodeCount());
 
         if ($count === 0) {
             return [];

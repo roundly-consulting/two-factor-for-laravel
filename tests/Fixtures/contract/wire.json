@@ -101,7 +101,7 @@
         }
     ],
     "fake": {
-        "secret": "FAKESECRET234567",
+        "secret": "FAKESECRET234567FAKESECRET234567",
         "secret_20": "FAKESECRET234567FAKE",
         "secret_40": "FAKESECRET234567FAKESECRET234567FAKESECR",
         "recovery_codes": [

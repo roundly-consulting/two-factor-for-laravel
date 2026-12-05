@@ -40,10 +40,10 @@ it('rejecting clears a prior acceptCode restriction', function (): void {
     expect($fake->verify('secret', '999111'))->toBeFalse();
 });
 
-it('returns a canned secret respecting the requested length', function (): void {
+it('returns a canned secret of the configured or requested length', function (): void {
     $fake = app(TwoFactorFake::class);
 
-    expect($fake->generateSecret())->toHaveLength(16)
+    expect($fake->generateSecret())->toHaveLength(32) // the configured secret_length
         ->and($fake->generateSecret(24))->toHaveLength(24)
         ->and($fake->generateSecret(0))->toBe('');
 });

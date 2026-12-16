@@ -6,6 +6,14 @@ All notable changes to `two-factor-for-laravel` are documented in this file. The
 
 ## Unreleased
 
+## 2.0.1 - 2026-12-16
+
+### Fixed
+
+- `TwoFactor::fake()` sizes a generated secret and recovery-code list from `two-factor.secret_length`
+  and `two-factor.recovery_codes.count` when none is passed, as the real service does, instead of a
+  fixed 16 characters and 8 codes.
+
 ## 2.0.0 - 2026-11-07
 
 ### Changed
